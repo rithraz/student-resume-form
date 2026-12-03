@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Resume Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <form class="resume-form" action="ResumeController" method="POST">
+            <p class="label"><b>Enter Name</b></p>
+            <input class="input" type="text" name="stdName" placeholder="Ahmad Zakwan" required /> <br><br>
+            
+            <p class="label"><b>Enter ID</b></p>
+            <input class="input" type="text" name="stdId" placeholder="2026137539" required /> <br><br>
+            
+            <p class="label"><b>Enter Email</b></p>
+            <input class="input" type="text" name="stdEmail" placeholder="2026137539@student.uitm.edu.my" required /> <br><br>
+            
+            <p class="label"><b>Enter Program Code</b></p>
+            <input class="input" type="text" name="stdProgramCode" placeholder="CS230" required /> <br><br>
+           
+            <p class="label"><b>Enter CGPA</b></p>
+            <input class="input" type="number" step="0.01" name="stdCgpa" placeholder="3.50" required /> <br><br>
+            
+            <p class="label"><b>Enter Year Of Experience</b></p>
+            <input class="input" type="number" step="0.01" name="stdYearOfExperience" placeholder="1" required /> <br><br>
+            
+            <p class="label"><b>Enter Career Objectives</b></p>
+            <textarea class="input" name="stdCareerObjectives" rows="4" cols="50"></textarea><br><br>
+             
+            <p class="label"><b>Skills</b></p>
+            <label class="option">Java</label>
+            <input class="check" type="checkbox" name="stdSkills" value="Java" />
+            
+            <label class="option">Python</label>
+            <input class="check" type="checkbox" name="stdSkills" value="Python" />
+            
+            <label class="option">SQL</label>
+            <input class="check" type="checkbox" name="stdSkills" value="SQL" /> <br><br>
+               
+            <p class="label"><b>Ready For Internship?</b></p>
+            <label class="option">Yes</label> <input class="check" type="radio" name="stdInternship" value="Yes" />
+            <label class="option">No</label> <input class="check" type="radio" name="stdInternship" value="No" />
+            <br><br>
+            
+            <input type="hidden" name="securityToken_539" value="12" />
+            
+            <input class="button" type="submit" value="Generate" name="generateResume" />
+        </form>
+    </body>
+</html>
